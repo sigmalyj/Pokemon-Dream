@@ -1,0 +1,36 @@
+{
+    "Stage": {
+        "stageID": 1
+    },
+    "bossCreated": false,
+    "endslide": 0,
+    "gameOverMessageShown": false,
+    "in_conversation": false,
+    "monsters": [],
+    "npcs": [
+        {
+            "next_conversation_id": 2,
+            "npcID": 2001,
+            "task_complete": false
+        }
+    ],
+    "offset": 0,
+    "offsetX": 0,
+    "offsetY": 0,
+    "player": {
+        "health": 100,
+        "x": 625,
+        "y": 460
+    },
+    "pokemon_count": 0,
+    "rocker_count": 0,
+    "stage1visited": true,
+    "stage2visited": false,
+    "stage3visited": false,
+    "stage4visited": false,
+    "stage5visited": false,
+    "stage6visited": false,
+    "stage7visited": false,
+    "stage8visited": false,
+    "trial_started": false
+}
